@@ -1,4 +1,9 @@
-<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1a3a78"><title>ETS DAME DIOP &amp; FRÈRES</title>
+<!DOCTYPE html><html lang="fr"><head>
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0B2A4A">
+<link rel="apple-touch-icon" href="icon-192.png">
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1a3a78"><title>ETS DAME DIOP &amp; FRÈRES</title>
 <style>
 :root{--g:#1a3a78;--o:#d4a43a;--bg:#f4f6fb;--c:#fff;--t:#000}
 *{box-sizing:border-box}body{margin:0;font:700 17px system-ui,sans-serif;background:var(--bg);color:var(--t)}
@@ -512,4 +517,10 @@ setInterval(chk,60000);addEventListener('online',chk);document.addEventListener(
 /*ENDSB*/
 applySet();$('#lh').style.display=DB.users.some(x=>x.login=='admin'&&x.ph&&hp('1234',x.salt)==x.ph)?'':'none';
 if(me().id){$('#lg').style.display='none';boot();chk()}
-</script></body></html>
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+}
+</script>
+</body></html>
